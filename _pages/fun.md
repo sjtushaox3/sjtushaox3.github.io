@@ -15,7 +15,7 @@ author_profile: true
 * I also used to post essays on it: mostly silence, occasionally nonsense.
 * **Poetry:** I write classical-style Chinese poems from time to time and casually throw them onto WeChat Moments.
 * I have been persistently loafing around in Baiyang Poetry Club, occasionally contributing modern poems to its collections for decorative literary purposes.
-* **Finance:** I am, unfortunately, broke. /(ㄒoㄒ)/~~
+* **Finance:** I am, unfortunately, broke. /(ㄒoㄒ)/~~ 再相信大A我就是狗。
 
 ### 🎮 Games
 
@@ -34,10 +34,10 @@ author_profile: true
 * A loyal believer in the Steam Deck.
 
 <div style="max-height:600px; overflow-y:auto; border:1px solid #ddd; padding:6px;">
-  <img src="/files/9.25.jpg" style="width:100%; display:block;">
+  <img src="/files/12.10.jpg" style="width:100%; display:block;">
 </div>
 
-Updated until 2026/9/25
+Updated until 2026/12/10
 
 ### ✍️ Thoughts
 
