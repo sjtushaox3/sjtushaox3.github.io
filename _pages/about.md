@@ -5,6 +5,7 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
+  - /service/
 ---
 
 <style>
@@ -80,11 +81,23 @@ redirect_from:
 
 ## Education
 
-**Shanghai Jiao Tong University**  
-- B.Eng. in Electrical and Computer Engineering (Minor in Data Science & Finance)  
-- Aug. 2022 – Aug. 2026  
+**Shanghai Jiao Tong University**
+- Ph.D. in Information and Communication Engineering (Sept. 2026 – Present)
+- B.Eng. in Electrical and Computer Engineering, Minor in Data Science & Finance (Aug. 2022 – Aug. 2026)
+- *Prior:* Research Assistant, Shanghai Advanced Institute of Finance (2024)
 
-**Shanghai Jiao Tong University**  
-- Ph.D. in Information and Communication Engineering  
-- Sept. 2026 – Present  
+## Awards & Honors
 
+- ITW 2026 Student Travel Grant (2026)
+- ISIT 2026 Student Travel Grant (2026)
+- Shanghai Jiao Tong University Outstanding Graduate Award (2026)
+- GC Qingyang Scholarship (2026)
+- Global Institute of Future Technology Scholars Program (2025–2026)
+- The Development Scholarship – Service (2025)
+- Advanced Teaching Assistant (2024)
+- Undergraduate Excellent Third Prize Scholarship (2022–2025)
+
+## Service
+
+- Reviewer, IEEE Information Theory Workshop (ITW), 2027
+- Advisor, Advising Center, SJTU (2025–present)
