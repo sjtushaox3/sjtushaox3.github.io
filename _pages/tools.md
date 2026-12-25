@@ -54,13 +54,13 @@ author_profile: true
 </style>
 
 <div class="tool-card">
-  <h3><a href="https://sjtushaox3.github.io/constellation-lab/">Constellation Lab</a></h3>
+  <h3><a href="https://sjtushaox3.github.io/constellation-explorer/">Constellation Explorer</a></h3>
   <p class="tool-desc">
     Interactive explorer for PSK, QAM, APSK, PCS-QAM, and our ITW'26 APSK family, with SVG, TikZ, and Matplotlib export.
   </p>
   <div class="tool-links">
-    <a class="tool-btn primary" href="https://sjtushaox3.github.io/constellation-lab/" target="_blank" rel="noopener noreferrer">Demo</a>
-    <a class="tool-btn" href="https://github.com/sjtushaox3/constellation-lab" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="tool-btn primary" href="https://sjtushaox3.github.io/constellation-explorer/" target="_blank" rel="noopener noreferrer">Demo</a>
+    <a class="tool-btn" href="https://github.com/sjtushaox3/constellation-explorer" target="_blank" rel="noopener noreferrer">GitHub</a>
     <a class="tool-btn" href="https://arxiv.org/abs/2605.25047" target="_blank" rel="noopener noreferrer">Paper</a>
     <a class="tool-btn" href="{{ '/files/ITW2026Pre.pdf' | relative_url }}">Slides</a>
   </div>
