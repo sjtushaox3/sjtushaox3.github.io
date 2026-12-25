@@ -83,7 +83,8 @@ redirect_from:
 
 **Shanghai Jiao Tong University**
 - Ph.D. in Information and Communication Engineering (Sept. 2026 – Present)
-- B.Eng. in Electrical and Computer Engineering, Minor in Data Science & Finance (Aug. 2022 – Aug. 2026)
+- B.Eng. in Electrical and Computer Engineering (Aug. 2022 – Aug. 2026)<br>
+  Minor in Data Science & Finance
 
 ## Awards & Honors
 
