@@ -14,18 +14,11 @@ author_profile: true
 }
 
 .tool-card h3 {
-  margin: 0 0 0.35rem;
-}
-
-.tool-meta {
-  font-size: 0.84rem;
-  color: #0f766e;
-  font-weight: 600;
-  margin-bottom: 0.55rem;
+  margin: 0 0 0.5rem;
 }
 
 .tool-desc {
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.9rem;
   line-height: 1.55;
 }
 
@@ -61,8 +54,7 @@ author_profile: true
 </style>
 
 <div class="tool-card">
-  <h3><a href="https://sjtushaox3.github.io/constellation-lab/">Constellation &amp; Tradeoff Lab</a></h3>
-  <div class="tool-meta">EN / 中文 · Local Browser</div>
+  <h3><a href="https://sjtushaox3.github.io/constellation-lab/">Constellation Lab</a></h3>
   <p class="tool-desc">
     Interactive explorer for PSK, QAM, APSK, PCS-QAM, and our ITW'26 APSK family, with SVG, TikZ, and Matplotlib export.
   </p>
