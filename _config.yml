@@ -24,9 +24,10 @@ author:
   email            : "shaox3@sjtu.edu.cn"
 
   # Academic websites
-  googlescholar    : "https://scholar.google.cz/citations?user=7x-fopoAAAAJ&hl=zh-CN"
+  googlescholar    : "https://scholar.google.com/citations?user=7x-fopoAAAAJ&hl=en"
   orcid            : "https://orcid.org/0009-0003-0607-5716"
   semantic         : "https://www.semanticscholar.org/author/2354281731"
+  github           : "sjtushaox3"
 
 # Site Settings
 atom_feed:
