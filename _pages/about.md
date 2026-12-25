@@ -84,7 +84,6 @@ redirect_from:
 **Shanghai Jiao Tong University**
 - Ph.D. in Information and Communication Engineering (Sept. 2026 – Present)
 - B.Eng. in Electrical and Computer Engineering, Minor in Data Science & Finance (Aug. 2022 – Aug. 2026)
-- *Prior:* Research Assistant, Shanghai Advanced Institute of Finance (2024)
 
 ## Awards & Honors
 
