@@ -4,6 +4,8 @@ permalink: /news/
 author_profile: true
 ---
 
+* **(Dec. 25, 2026)** Launched **[Constellation Lab](https://sjtushaox3.github.io/constellation-lab/)** ([GitHub](https://github.com/sjtushaox3/constellation-lab)), an interactive browser tool for constellation shaping and rate–energy tradeoffs (including our *ITW 2026* APSK design).
+
 * **(Nov. 9, 2026)** New paper **"RelFACT: Reliable and Fast Aging-Aware Cell-to-Path Timing Analysis with Fine-Grained Transistor Stress Modeling"** accepted by *ACM Transactions on Design Automation of Electronic Systems (TODAES)*.<br>
   Note: *TODAES* is a **CCF B-ranked journal**.
 
